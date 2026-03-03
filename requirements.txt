@@ -1,0 +1,4 @@
+flask
+lxml
+unbabel-comet
+torch
